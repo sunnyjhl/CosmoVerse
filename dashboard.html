@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CosmoVerse</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-text">CosmoVerse</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Cosmo<span>Verse</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="planets.html">Planets</a>
+            <a href="missions.html">Missions</a>
+            <a href="blackholes.html">Black Holes</a>
+            <a href="dashboard.html" class="active">Dashboard</a>
+        </div>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-container section">
+        <div class="section-header">
+            <h2 class="fade-in">Space Exploration Dashboard</h2>
+            <p class="fade-in stagger-1">Statistics and insights about our universe</p>
+        </div>
+        
+        <!-- Statistics Cards -->
+        <div class="stats-grid">
+            <div class="glass-card stat-card fade-in stagger-2">
+                <div class="stat-number" data-target="100" data-suffix="+">0</div>
+                <div class="stat-label">Billion Galaxies</div>
+            </div>
+            
+            <div class="glass-card stat-card fade-in stagger-3">
+                <div class="stat-number" data-target="400" data-suffix="B">0</div>
+                <div class="stat-label">Stars in Milky Way</div>
+            </div>
+            
+            <div class="glass-card stat-card fade-in stagger-4">
+                <div class="stat-number" data-target="8" data-suffix="">0</div>
+                <div class="stat-label">Planets in Solar System</div>
+            </div>
+            
+            <div class="glass-card stat-card fade-in stagger-5">
+                <div class="stat-number" data-target="500" data-suffix="+">0</div>
+                <div class="stat-label">Exoplanets Discovered</div>
+            </div>
+            
+            <div class="glass-card stat-card fade-in stagger-6">
+                <div class="stat-number" data-target="12" data-suffix="">0</div>
+                <div class="stat-label">Humans Walked on Moon</div>
+            </div>
+            
+            <div class="glass-card stat-card fade-in stagger-6">
+                <div class="stat-number" data-target="24" data-suffix="">0</div>
+                <div class="stat-label">Astronauts in Space Now</div>
+            </div>
+        </div>
+        
+        <!-- Charts Section -->
+        <div class="dashboard-charts">
+            <div class="glass-card chart-card fade-in">
+                <h3>Planet Composition (Gas Giants)</h3>
+                <div class="chart-container" data-chart="planetComposition"></div>
+            </div>
+            
+            <div class="glass-card chart-card fade-in">
+                <h3>Space Missions by Decade</h3>
+                <div class="chart-container" data-chart="missionTimeline"></div>
+            </div>
+            
+            <div class="glass-card chart-card fade-in">
+                <h3>Exploration Progress</h3>
+                <div class="chart-container" data-chart="explorationProgress"></div>
+            </div>
+        </div>
+        
+        <!-- Progress Bars -->
+        <div class="glass-card fade-in" style="margin-top: 2rem;">
+            <h3 style="font-family: var(--font-display); margin-bottom: 2rem; color: var(--primary-color);">Exploration Milestones</h3>
+            
+            <div class="progress-bars">
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span class="progress-label">Moon Exploration</span>
+                        <span class="progress-value">100%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="100%"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span class="progress-label">Mars Exploration</span>
+                        <span class="progress-value">45%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="45%"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span class="progress-label">Asteroid Belt</span>
+                        <span class="progress-value">30%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="30%"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span class="progress-label">Outer Planets</span>
+                        <span class="progress-value">25%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="25%"></div>
+                    </div>
+                </div>
+                
+                <div class="progress-item">
+                    <div class="progress-header">
+                        <span class="progress-label">Interstellar Space</span>
+                        <span class="progress-value">5%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-width="5%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2024 <span>CosmoVerse</span>. Explore the universe responsibly.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

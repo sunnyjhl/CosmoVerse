@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets - CosmoVerse</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-text">CosmoVerse</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Cosmo<span>Verse</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="planets.html" class="active">Planets</a>
+            <a href="missions.html">Missions</a>
+            <a href="blackholes.html">Black Holes</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Planets Section -->
+    <section class="section">
+        <div class="section-header">
+            <h2 class="fade-in">The Planets of Our Solar System</h2>
+            <p class="fade-in stagger-1">Explore the eight planets that orbit our Sun, from tiny Mercury to the giant Jupiter</p>
+        </div>
+        
+        <div class="planets-grid">
+            <div class="glass-card planet-card fade-in stagger-2" data-planet="mercury">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-mercury"></div>
+                    <h3>Mercury</h3>
+                    <p class="planet-type">Terrestrial Planet</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-3" data-planet="venus">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-venus"></div>
+                    <h3>Venus</h3>
+                    <p class="planet-type">Terrestrial Planet</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-4" data-planet="earth">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-earth"></div>
+                    <h3>Earth</h3>
+                    <p class="planet-type">Terrestrial Planet</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-5" data-planet="mars">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-mars"></div>
+                    <h3>Mars</h3>
+                    <p class="planet-type">Terrestrial Planet</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-6" data-planet="jupiter">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-jupiter"></div>
+                    <h3>Jupiter</h3>
+                    <p class="planet-type">Gas Giant</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-6" data-planet="saturn">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-saturn"></div>
+                    <h3>Saturn</h3>
+                    <p class="planet-type">Gas Giant</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-6" data-planet="uranus">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-uranus"></div>
+                    <h3>Uranus</h3>
+                    <p class="planet-type">Ice Giant</p>
+                </div>
+            </div>
+            
+            <div class="glass-card planet-card fade-in stagger-6" data-planet="neptune">
+                <div class="planet-card-inner">
+                    <div class="planet-visual planet-neptune"></div>
+                    <h3>Neptune</h3>
+                    <p class="planet-type">Ice Giant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planet Modal -->
+    <div class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-planet-visual"></div>
+            <h2>Planet Name</h2>
+            <div class="modal-info">
+                <div class="modal-info-item">
+                    <span>Type</span>
+                    <strong>Type</strong>
+                </div>
+                <div class="modal-info-item">
+                    <span>Diameter</span>
+                    <strong>Diameter</strong>
+                </div>
+                <div class="modal-info-item">
+                    <span>Distance from Sun</span>
+                    <strong>Distance</strong>
+                </div>
+                <div class="modal-info-item">
+                    <span>Orbital Period</span>
+                    <strong>Period</strong>
+                </div>
+                <div class="modal-info-item">
+                    <span>Moons</span>
+                    <strong>Moons</strong>
+                </div>
+            </div>
+            <p class="modal-description">Description</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2024 <span>CosmoVerse</span>. Explore the universe responsibly.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
